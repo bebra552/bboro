@@ -1,0 +1,62 @@
+#ysp-panel {
+  position: fixed !important;
+  bottom: 24px !important;
+  right: 24px !important;
+  z-index: 2147483647 !important;
+  width: 330px;
+  height: fit-content;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 14px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-size: 13px;
+  color: #e0e0e0;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+  user-select: none;
+}
+#ysp-panel h2 {
+  font-size: 13px; font-weight: 600; color: #fff;
+  margin: 0 0 10px;
+  display: flex; justify-content: space-between; align-items: center;
+  cursor: move;
+}
+#ysp-panel h2 span { font-size: 12px; color: #777; font-weight: 400; cursor: pointer; }
+#ysp-panel h2 span:hover { color: #aaa; }
+#ysp-status {
+  background: #111; border: 1px solid #2a2a2a; border-radius: 6px;
+  padding: 7px 9px; min-height: 38px; font-size: 12px; color: #999;
+  margin-bottom: 9px; line-height: 1.5; word-break: break-word;
+}
+#ysp-status.warn  { color: #f0a500; border-color: #5a3a00; }
+#ysp-status.error { color: #e05555; border-color: #5a1a1a; }
+#ysp-status.ok    { color: #4caf7d; border-color: #1a4a2a; }
+#ysp-progress-wrap { height: 4px; background: #2a2a2a; border-radius: 2px; margin-bottom: 4px; display: none; }
+#ysp-progress-bar  { height: 100%; background: #4a90d9; width: 0%; border-radius: 2px; transition: width 0.3s; }
+#ysp-progress-label { font-size: 11px; color: #777; text-align: right; margin-bottom: 9px; display: none; }
+.ysp-row { display: grid; align-items: center; gap: 6px; margin-bottom: 8px; color: #999; font-size: 11px; }
+.ysp-row-2 { grid-template-columns: 1fr 80px; }
+.ysp-row-3 { grid-template-columns: 1fr 54px auto 54px; }
+.ysp-row-full { grid-template-columns: 1fr; }
+.ysp-row input[type=number], .ysp-row input[type=text] {
+  width: 100%; box-sizing: border-box;
+  background: #111; border: 1px solid #333; border-radius: 5px;
+  color: #e0e0e0; padding: 5px 4px; font: inherit; text-align: center;
+}
+.ysp-row input[type=file] { color: #999; font-size: 11px; width: 100%; }
+.ysp-row label { display: flex; align-items: center; gap: 7px; }
+#ysp-mode-row { display: flex; gap: 10px; margin-bottom: 8px; font-size: 11px; color: #999; }
+#ysp-mode-row label { display: flex; align-items: center; gap: 4px; cursor: pointer; }
+#ysp-btn-row { display: flex; gap: 7px; margin-top: 4px; }
+#ysp-panel button {
+  flex: 1; padding: 7px 0; border: none; border-radius: 5px;
+  font-size: 12px; font-weight: 500; cursor: pointer; font-family: inherit;
+}
+#ysp-panel button:disabled { opacity: 0.35; cursor: default; }
+#ysp-btn-start  { background: #4a90d9; color: #fff; }
+#ysp-btn-stop   { background: #333; color: #bbb; }
+#ysp-btn-captcha {
+  width: 100%; margin-top: 8px; background: #b87200; color: #fff;
+  padding: 8px 0; border: none; border-radius: 5px;
+  font-size: 12px; font-weight: 600; cursor: pointer; font-family: inherit; display: none;
+}

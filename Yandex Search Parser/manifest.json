@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Yandex Search Parser",
+  "version": "1.0",
+  "permissions": ["downloads", "storage", "webNavigation", "tabs"],
+  "host_permissions": ["https://*.yandex.ru/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://*.yandex.ru/search/*"],
+    "js": ["content.js"],
+    "css": ["panel.css"],
+    "run_at": "document_idle",
+    "all_frames": false
+  }]
+}
